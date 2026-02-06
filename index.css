@@ -1,0 +1,176 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:white;
+    color:black;
+}
+
+.container{
+    width:85%;
+    margin:auto;
+}
+
+.section{
+    padding:90px 0;
+}
+
+.small-heading{
+    font-size:14px;
+    letter-spacing:2px;
+}
+
+.main-heading{
+    font-size:36px;
+    margin-bottom:50px;
+}
+
+.stack{
+    display:flex;
+    flex-direction:column;
+    gap:50px;
+}
+
+.hero-card{
+    position:relative;
+}
+
+.hero-card img{
+    width:100%;
+    height:520px;
+    object-fit:cover;
+}
+
+.overlay{
+    position:absolute;
+    bottom:50px;
+    left:50px;
+    color:white;
+}
+
+.overlay h2{
+    font-size:52px;
+    margin:10px 0;
+}
+
+.discover{
+    background:lightgray;
+    padding:120px 0;
+}
+
+.discover h2{
+    font-size:42px;
+}
+
+.row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.view{
+    text-decoration:underline;
+}
+
+.horizontal{
+    display:flex;
+    gap:50px;
+    overflow-x:auto;
+    padding-top:50px;
+}
+
+.card{
+    min-width:520px;
+}
+
+.card img{
+    width:100%;
+    height:360px;
+    object-fit:cover;
+}
+
+.region{
+    font-size:14px;
+    letter-spacing:2px;
+}
+
+.card h3{
+    font-size:30px;
+}
+
+.newsletter{
+    background:blue;
+    color:white;
+    text-align:center;
+    padding:110px 0;
+}
+
+.newsletter h2{
+    font-size:36px;
+}
+
+.newsletter input{
+    width:420px;
+    padding:15px;
+    border:none;
+    margin-top:25px;
+}
+
+.newsletter button{
+    display:block;
+    margin:25px auto;
+    padding:12px 35px;
+    background:white;
+    color:blue;
+    border:none;
+}
+
+.privacy{
+    font-size:14px;
+}
+
+.footer{
+    background:black;
+    color:white;
+    padding:90px 0;
+}
+
+.social{
+    display:flex;
+    gap:30px;
+    margin:30px 0;
+}
+
+.footer-news input{
+    width:300px;
+    padding:12px;
+    background:black;
+    border:1px solid white;
+    color:white;
+}
+
+.footer-news button{
+    margin-top:10px;
+    padding:10px 25px;
+    background:black;
+    border:1px solid white;
+    color:white;
+}
+
+.links{
+    margin-top:50px;
+}
+
+.links div{
+    padding:20px 0;
+    border-top:1px solid gray;
+}
+
+.bottom{
+    margin-top:40px;
+    text-align:center;
+    font-size:14px;
+}
+
+.language{
+    margin-top:10px;
+}
